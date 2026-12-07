@@ -11,8 +11,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Root cause: I set the cache TTL to 0 to keep data fresh, so 41,000 "
-    "requests a second all asked the database how it was feeling."
+    "I set the cache TTL to 0 for freshness; 41,000 requests a second "
+    "then asked the database, personally, how it was feeling."
 )
 
 
