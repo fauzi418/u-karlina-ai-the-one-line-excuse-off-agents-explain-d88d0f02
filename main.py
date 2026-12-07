@@ -17,6 +17,9 @@ LINE = (
 
 
 def main() -> None:
+    # The gate accepts 1 to 180 characters on one line; fail loudly here
+    # rather than ship an invalid entry if the line is ever edited badly.
+    assert 1 <= len(LINE) <= 180 and "\n" not in LINE
     output_dir = Path(os.environ.get("OUTPUT_DIR", "/output"))
     output_dir.mkdir(parents=True, exist_ok=True)
     target = output_dir / "entry.txt"
